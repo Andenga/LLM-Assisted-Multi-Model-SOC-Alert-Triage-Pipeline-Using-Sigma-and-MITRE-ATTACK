@@ -1,0 +1,4 @@
+model,cold_load_s,cold_wall_s,warm_wall_median_s,gen_tok_s_median,prompt_tok_s_median,gen_tokens_median,memory_gb,vram_gb
+foundation-sec:8b-instruct,12.79,124.86,97.57,2.8,744.6,270,5.83,0.0
+qwen3.5:9b,27.29,180.94,96.02,2.6,632.9,246,6.01,0.0
+gpt-oss:20b,79.03,189.27,66.72,4.1,1383.7,263,13.07,0.0
